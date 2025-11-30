@@ -1,0 +1,6 @@
+name: nanostat
+channels:
+  - bioconda
+  - conda-forge
+dependencies:
+  - nanostat

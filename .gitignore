@@ -1,0 +1,74 @@
+##############################
+# Snakemake
+##############################
+
+# Snakemake metadata
+.snakemake/
+.snakejob.*
+
+# Reports and DAGs
+dag.svg
+dag.pdf
+report.html
+report.zip
+
+##############################
+# Conda / Mamba
+##############################
+
+# Snakemake-managed conda envs
+.envs/
+conda-envs/
+*/.snakemake/conda/
+
+# General conda/mamba
+conda-meta/
+pkgs/
+
+##############################
+# Execution outputs
+##############################
+
+results/
+logs/
+benchmarks/
+tmp/
+temp/
+scratch/
+
+##############################
+# Python
+##############################
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.python-version
+
+# Virtual environments
+venv/
+env/
+.env/
+.virtualenv/
+
+##############################
+# OS files
+##############################
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+##############################
+# Editors
+##############################
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/

@@ -1,0 +1,9 @@
+ont_reads: "data/raw/mini/minion_2d.fq"
+illumina_r1: "data/raw/mini/illumina_f.fq"
+illumina_r2: "data/raw/mini/illumina_r.fq"
+
+genome_size: "4.0m"      # tamaño aprox. de E. coli
+prefix: "ecoli_unicycler"
+threads: 80
+canu.max_memory: 128G
+racon_rounds: 3        

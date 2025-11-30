@@ -1,0 +1,8 @@
+# envs/assembly_stats.yaml
+name: assembly_stats
+channels:
+  - bioconda
+  - conda-forge
+  - defaults
+dependencies:
+  - assembly-stats
